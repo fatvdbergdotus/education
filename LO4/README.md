@@ -122,6 +122,10 @@ This also requires a safe learning environment in which students feel comfortabl
 
 **Key takeaway:** A good teacher does not simply measure what students know; a good teacher uses assessment to discover what students need to learn next.
 
+**A concrete situation:**
+> [!IMPORTANT]
+> A concrete situation will be included here
+
 <a id="framework_hattie"></a>
 ## The Feedback Model – Hattie and Timperley
 
@@ -274,6 +278,10 @@ Giving students a grade or simply telling them that their work is incorrect does
 A supportive learning environment is essential. Students should feel comfortable asking questions, making mistakes and receiving constructive criticism. Mistakes should be treated as opportunities for development rather than as failures. Teachers should also be open to feedback from students and willing to adapt their teaching methods when necessary.
 
 **Key takeaway:** Effective feedback does not simply tell students how they performed. It helps them understand where they are going, how they are progressing and what they can do next to improve.
+
+**A concrete situation:**
+> [!IMPORTANT]
+> A concrete situation will be included here
 
 # References
 - <a id="ref1"></a> [1] Wiliam, Dylan. "What is assessment for learning?." Studies in educational evaluation 37.1 (2011): 3-14.
