@@ -36,9 +36,10 @@ The three phases are closely related. The forethought phase determines how stude
 
 The ultimate aim of the SRL framework is to help students become **independent, motivated, and reflective learners** who can take responsibility for their own development, adapt their learning strategies when necessary, and continue learning throughout their professional lives.
 
-**How I apply this framework:** My experience teaching Software Engineering, Functional Programming, and Systems Thinking at Fontys has shown me the importance of helping students structure their learning and monitor their own progress. When organising workshops and supervising internship students, I encourage learners to define objectives, divide complex tasks into manageable activities, evaluate their progress, and reflect on their results. I believe that students initially benefit from a structured approach based on **Waterfall principles**, in which learning objectives are clearly defined, activities are planned in advance, and progress is monitored against specific milestones. This provides students with guidance, predictability, and a clear understanding of what is expected of them. As students gain knowledge, experience, and confidence, I gradually introduce **Agile principles**, encouraging them to work iteratively, seek feedback, evaluate their progress regularly, and adapt their approach based on new insights. This gradual transition from a structured to a more flexible approach helps students develop greater autonomy, responsibility, and self-regulation. I apply these principles to my own professional development as well, through academic research, professional activities, and online courses, including Udemy. Ultimately, I believe that students learn more effectively when they understand not only what they need to learn, but also how to plan, manage, monitor, and evaluate their own learning process.
+### How I apply this framework
+My experience teaching Software Engineering, Functional Programming, and Systems Thinking at Fontys has shown me the importance of helping students structure their learning and monitor their own progress. When organising workshops and supervising internship students, I encourage learners to define objectives, divide complex tasks into manageable activities, evaluate their progress, and reflect on their results. I believe that students initially benefit from a structured approach based on **Waterfall principles**, in which learning objectives are clearly defined, activities are planned in advance, and progress is monitored against specific milestones. This provides students with guidance, predictability, and a clear understanding of what is expected of them. As students gain knowledge, experience, and confidence, I gradually introduce **Agile principles**, encouraging them to work iteratively, seek feedback, evaluate their progress regularly, and adapt their approach based on new insights. This gradual transition from a structured to a more flexible approach helps students develop greater autonomy, responsibility, and self-regulation. I apply these principles to my own professional development as well, through academic research, professional activities, and online courses, including Udemy. Ultimately, I believe that students learn more effectively when they understand not only what they need to learn, but also how to plan, manage, monitor, and evaluate their own learning process.
 
-**A concrete situation:**
+### A concrete situation
 > [!IMPORTANT]
 > A concrete situation will be included here
 
@@ -84,7 +85,8 @@ Examples of scaffolding include:
 
 The objective is not to provide students with the answers, but to give them enough support to develop the ability to find answers themselves.
 
-**How I apply this framework:** I apply the principles of the ZPD by considering students' existing knowledge, experience, and individual learning needs before introducing more challenging concepts. For example, when teaching programming, I would first establish whether students understand fundamental concepts such as variables, conditional statements, loops, and methods. I can then introduce more complex topics, such as object-oriented programming, by building on this existing knowledge.
+### How I apply this framework
+I apply the principles of the ZPD by considering students' existing knowledge, experience, and individual learning needs before introducing more challenging concepts. For example, when teaching programming, I would first establish whether students understand fundamental concepts such as variables, conditional statements, loops, and methods. I can then introduce more complex topics, such as object-oriented programming, by building on this existing knowledge.
 
 Initially, I provide explanations, demonstrations, worked examples, and structured programming exercises. As students become more familiar with the concepts, I introduce increasingly complex problems and encourage them to develop their own solutions. Rather than immediately correcting every mistake or providing a complete solution, I use guiding questions and constructive feedback to help students identify and resolve problems independently.
 
@@ -94,7 +96,7 @@ I also believe that creating a safe and supportive learning environment is essen
 
 The ultimate objective of the ZPD is to help students move from **what they can achieve with assistance to what they can accomplish independently**. By providing appropriate guidance and gradually reducing support, I aim to develop students' knowledge, confidence, problem-solving abilities, and independence.
 
-**A concrete situation:**
+### A concrete situation
 > [!IMPORTANT]
 > A concrete situation will be included here
 
