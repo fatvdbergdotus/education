@@ -141,7 +141,7 @@ This attitude also contributes to a safe learning environment. When teachers dem
 
 Ultimately, the ALACT model reinforces my belief that professional development is a continuous process. By systematically reflecting on experiences, examining underlying factors, considering alternatives, and testing improvements, I aim to become a more effective, reflective, and adaptable teacher.
 
-**A concrete situation:**
+#### A concrete situation
 > [!IMPORTANT]
 > A concrete situation will be included here
 
@@ -316,7 +316,7 @@ I also consider feedback from students and colleagues an important source of inf
 
 An important principle in my teaching philosophy is that **teachers should also be willing to acknowledge uncertainty, make mistakes, and learn from them**. I do not consider teaching a process in which the teacher always has the correct answer or the perfect approach. Instead, I see it as a continuous process of learning and development. The willingness to recognise mistakes and use them constructively is an important part of becoming a more effective educator.
 
-**A concrete situation:**
+#### A concrete situation
 > [!IMPORTANT]
 > A concrete situation will be included here
 
