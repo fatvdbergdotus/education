@@ -122,7 +122,7 @@ This also requires a safe learning environment in which students feel comfortabl
 
 **Key takeaway:** A good teacher does not simply measure what students know; a good teacher uses assessment to discover what students need to learn next.
 
-**A concrete situation:**
+#### A concrete situation
 > [!IMPORTANT]
 > A concrete situation will be included here
 
@@ -279,7 +279,7 @@ A supportive learning environment is essential. Students should feel comfortable
 
 **Key takeaway:** Effective feedback does not simply tell students how they performed. It helps them understand where they are going, how they are progressing and what they can do next to improve.
 
-**A concrete situation:**
+#### A concrete situation
 > [!IMPORTANT]
 > A concrete situation will be included here
 
