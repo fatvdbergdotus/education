@@ -38,6 +38,10 @@ The ultimate aim of the SRL framework is to help students become **independent, 
 
 **How I apply this framework:** My experience teaching Software Engineering, Functional Programming, and Systems Thinking at Fontys has shown me the importance of helping students structure their learning and monitor their own progress. When organising workshops and supervising internship students, I encourage learners to define objectives, divide complex tasks into manageable activities, evaluate their progress, and reflect on their results. I believe that students initially benefit from a structured approach based on **Waterfall principles**, in which learning objectives are clearly defined, activities are planned in advance, and progress is monitored against specific milestones. This provides students with guidance, predictability, and a clear understanding of what is expected of them. As students gain knowledge, experience, and confidence, I gradually introduce **Agile principles**, encouraging them to work iteratively, seek feedback, evaluate their progress regularly, and adapt their approach based on new insights. This gradual transition from a structured to a more flexible approach helps students develop greater autonomy, responsibility, and self-regulation. I apply these principles to my own professional development as well, through academic research, professional activities, and online courses, including Udemy. Ultimately, I believe that students learn more effectively when they understand not only what they need to learn, but also how to plan, manage, monitor, and evaluate their own learning process.
 
+**A concrete situation:**
+> [!IMPORTANT]
+> A concrete situation will be included here
+
 <a id="framework_vygotsky"></a>
 ## Zone of Proximal Development – Vygotsky
 
@@ -89,6 +93,10 @@ My experience supervising internship students also relates to this approach. Stu
 I also believe that creating a safe and supportive learning environment is essential when applying this framework. Students should feel comfortable asking questions, expressing uncertainty, experimenting, and making mistakes. Such an environment encourages students to take on challenges without being afraid of failure.
 
 The ultimate objective of the ZPD is to help students move from **what they can achieve with assistance to what they can accomplish independently**. By providing appropriate guidance and gradually reducing support, I aim to develop students' knowledge, confidence, problem-solving abilities, and independence.
+
+**A concrete situation:**
+> [!IMPORTANT]
+> A concrete situation will be included here
 
 # References
 - <a id="ref1"></a> [1] Schunk, Dale H., and Barry J. Zimmerman, eds. Self-regulated learning: From teaching to self-reflective practice. Guilford Press, 1998.
