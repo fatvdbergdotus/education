@@ -62,7 +62,7 @@ I consider constructive alignment particularly important because it helps ensure
 
 Ultimately, constructive alignment helps create a learning environment in which **learning outcomes, teaching activities, and assessment reinforce one another**, giving students a clear understanding of what they are expected to achieve and providing meaningful opportunities to develop and demonstrate their competencies.
 
-**A concrete situation:**
+#### A concrete situation
 > [!IMPORTANT]
 > A concrete situation will be included here
 
@@ -200,7 +200,7 @@ I believe that Backward Design contributes to effective education because it enc
 
 Ultimately, Backward Design helps create **purposeful, coherent, and goal-oriented education**, in which learning outcomes guide assessment and instructional decisions from the beginning.
 
-**A concrete situation:**
+#### A concrete situation
 > [!IMPORTANT]
 > A concrete situation will be included here
 
