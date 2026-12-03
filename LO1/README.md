@@ -96,8 +96,7 @@ I also believe that creating a safe and supportive learning environment is essen
 The ultimate objective of the ZPD is to help students move from **what they can achieve with assistance to what they can accomplish independently**. By providing appropriate guidance and gradually reducing support, I aim to develop students' knowledge, confidence, problem-solving abilities, and independence.
 
 #### A concrete situation
-> [!IMPORTANT]
-> A concrete situation will be included here
+[Applying Vygotsky's Zone of Proximal Development to Semester 1 C# Students](apply_vygotsky.md)
 
 # References
 - <a id="ref1"></a> [1] Schunk, Dale H., and Barry J. Zimmerman, eds. Self-regulated learning: From teaching to self-reflective practice. Guilford Press, 1998.
@@ -106,4 +105,4 @@ The ultimate objective of the ZPD is to help students move from **what they can 
 - <a id="ref4"></a> [4] Panadero, Ernesto. "A review of self-regulated learning: Six models and four directions for research." Frontiers in psychology 8 (2017): 422.
 - <a id="ref5"></a> [5] Shabani, Karim. "Vygotsky's zone of proximal development: Instructional implications and teachers' professional development." English language teaching (2010).
 - <a id="ref6"></a> [6] Chaiklin, Seth. "The zone of proximal development in Vygotsky’s analysis of learning and instruction." Vygotsky’s educational theory in cultural context 1.2 (2003): 39-64.
-- <a id="ref7"></a> [7]Eun, Barohny. "The zone of proximal development as an overarching concept: A framework for synthesizing Vygotsky’s theories." Educational philosophy and theory 51.1 (2019): 18-30.
+- <a id="ref7"></a> [7] Eun, Barohny. "The zone of proximal development as an overarching concept: A framework for synthesizing Vygotsky’s theories." Educational philosophy and theory 51.1 (2019): 18-30.
