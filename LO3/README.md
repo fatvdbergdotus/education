@@ -316,8 +316,7 @@ I also consider feedback from students and colleagues an important source of inf
 An important principle in my teaching philosophy is that **teachers should also be willing to acknowledge uncertainty, make mistakes, and learn from them**. I do not consider teaching a process in which the teacher always has the correct answer or the perfect approach. Instead, I see it as a continuous process of learning and development. The willingness to recognise mistakes and use them constructively is an important part of becoming a more effective educator.
 
 #### A concrete situation
-> [!IMPORTANT]
-> A concrete situation will be included here
+[Application: Gibbs' Reflective Cycle in Supervising Internship Students](apply_gibbs.md)
 
 #### Conclusion
 
