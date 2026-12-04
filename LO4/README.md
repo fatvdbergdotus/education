@@ -123,8 +123,7 @@ This also requires a safe learning environment in which students feel comfortabl
 **Key takeaway:** A good teacher does not simply measure what students know; a good teacher uses assessment to discover what students need to learn next.
 
 #### A concrete situation
-> [!IMPORTANT]
-> A concrete situation will be included here
+[Examining and Assessing: Application to a Functional Programming Course](apply_examing.md)
 
 <a id="framework_hattie"></a>
 ## The Feedback Model – Hattie and Timperley
