@@ -200,8 +200,7 @@ I believe that Backward Design contributes to effective education because it enc
 Ultimately, Backward Design helps create **purposeful, coherent, and goal-oriented education**, in which learning outcomes guide assessment and instructional decisions from the beginning.
 
 #### A concrete situation
-> [!IMPORTANT]
-> A concrete situation will be included here
+[Application: Backward Design in a First-Semester Functional Programming Course at Fontys ICT](apply_fp.md)
 
 # References
 - <a id="ref1"></a> [1] Biggs, John. "Enhancing teaching through constructive alignment." Higher education 32.3 (1996): 347-364.
