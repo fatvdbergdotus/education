@@ -63,8 +63,7 @@ I consider constructive alignment particularly important because it helps ensure
 Ultimately, constructive alignment helps create a learning environment in which **learning outcomes, teaching activities, and assessment reinforce one another**, giving students a clear understanding of what they are expected to achieve and providing meaningful opportunities to develop and demonstrate their competencies.
 
 #### A concrete situation
-> [!IMPORTANT]
-> A concrete situation will be included here
+[Application: Constructive Alignment in a First-Semester C# Course at Fontys ICT](apply_ca.md)
 
 <a id="framework_wiggins"></a>
 ## Backward Design – Wiggins and McTighe
