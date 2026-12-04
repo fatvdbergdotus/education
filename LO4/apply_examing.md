@@ -1,4 +1,4 @@
-## LO4 – Examining and Assessing: Application to a Functional Programming Course
+## Examining and Assessing: Application to a Functional Programming Course
 
 The following section applies **Assessment for Learning (AfL), developed by Black and Wiliam**, to a first-semester Functional Programming course at Fontys ICT. The objective is to use assessment not only to evaluate students' programming skills but also to support their learning throughout the course.
 
