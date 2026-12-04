@@ -142,8 +142,7 @@ This attitude also contributes to a safe learning environment. When teachers dem
 Ultimately, the ALACT model reinforces my belief that professional development is a continuous process. By systematically reflecting on experiences, examining underlying factors, considering alternatives, and testing improvements, I aim to become a more effective, reflective, and adaptable teacher.
 
 #### A concrete situation
-> [!IMPORTANT]
-> A concrete situation will be included here
+[Application: The ALACT Model in a Sixth-Semester Enterprise Engineering Course at Fontys ICT](apply_alact.md)
 
 <a id="framework_gibbs"></a>
 ## Gibbs' Reflective Cycle – Graham Gibbs
