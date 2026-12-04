@@ -279,8 +279,7 @@ A supportive learning environment is essential. Students should feel comfortable
 **Key takeaway:** Effective feedback does not simply tell students how they performed. It helps them understand where they are going, how they are progressing and what they can do next to improve.
 
 #### A concrete situation
-> [!IMPORTANT]
-> A concrete situation will be included here
+[Assessment for Learning (AfL) – First-Semester C# Students](apply_afl,md)
 
 # References
 - <a id="ref1"></a> [1] Wiliam, Dylan. "What is assessment for learning?." Studies in educational evaluation 37.1 (2011): 3-14.
