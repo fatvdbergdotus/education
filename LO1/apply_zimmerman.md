@@ -6,21 +6,21 @@ I structure the supervision process around Zimmerman's three phases:
 
 ## 1. Forethought – Planning and goal setting
 
-At the beginning of the internship, I work with students to establish clear learning objectives and define the expected outcomes of their internship assignment. Together, we identify the knowledge and skills they need to develop, break down complex assignments into manageable tasks, and establish milestones and deadlines.
+At the beginning of the internship, I work with students to establish clear learning objectives and define the expected outcomes of their internship assignment. Together, we identify the knowledge and skills they need to develop, break down complex assignments into manageable tasks, and establish **milestones** and **deadlines**.
 
-Initially, I provide a relatively structured approach based on Waterfall principles. This gives students a clear roadmap, helps them understand expectations, and provides a manageable starting point for their work. I also encourage students to anticipate potential challenges and consider which strategies and resources they might need.
+Initially, I provide a relatively structured approach based on Waterfall principles. This gives students a clear roadmap, helps them understand expectations, and provides a manageable starting point for their work. I also encourage students to anticipate potential challenges and consider which **strategies** and **resources** they might need.
 
 ## 2. Performance – Execution and progress monitoring
 
-During the internship, students execute their planned activities while regularly monitoring their progress. I encourage them to maintain a task overview, document their activities, and compare their actual progress with the established objectives and milestones.
+During the internship, students execute their planned activities while regularly monitoring their progress. I encourage them to maintain a **task overview**, document their activities, and compare their actual progress with the established objectives and milestones.
 
-Through regular supervision meetings, I discuss their progress, technical challenges, and chosen problem-solving strategies. Rather than immediately providing solutions, I encourage students to investigate problems independently, consider alternative approaches, and explain their reasoning.
+Through regular supervision meetings, I discuss their **progress**, technical challenges, and chosen problem-solving strategies. Rather than immediately providing solutions, I encourage students to investigate problems independently, consider alternative approaches, and explain their reasoning.
 
 As students become more confident and experienced, I gradually introduce Agile principles. For example, students can work in shorter iterations, define achievable weekly goals, demonstrate intermediate results, and incorporate feedback into subsequent activities.
 
 ## 3. Self-reflection – Evaluation and improvement
 
-At regular intervals and at the end of the internship, I encourage students to reflect on both their technical results and their personal development. They evaluate whether they achieved their learning objectives, identify challenges they encountered, and consider which approaches were effective.
+At regular intervals and at the end of the internship, I encourage students to **reflect** on both their **technical results** and their **personal development**. They evaluate whether they achieved their learning objectives, identify challenges they encountered, and consider which approaches were effective.
 
 I use reflective discussions and feedback sessions to help students recognise their strengths and identify areas for improvement. Importantly, I ask students to formulate concrete improvement actions and incorporate these into their subsequent planning.
 
